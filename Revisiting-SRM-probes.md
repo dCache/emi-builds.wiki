@@ -18,6 +18,33 @@
     * gfal.gfal_ls()
     * gfal.gfal_get_results()
 
+# Nagios probes
+
+* org.sam.SRM-probe
+    * GetSURLs
+        * gridmon.query_bdii
+    * LsDir
+       * gfal.gfal_init()
+       * gridmon.get_lcg_util_gfal_ver()
+       * gfal.gfal_ls()
+       * gfal.gfal_internal_free()
+    * Put
+        * lcg_util.lcg_cp3()
+        * gridmon.utils.to_retcode()
+    * Ls
+        * gfal.init()
+        * gfal.internal_free()
+        * gfal.gfal_ls()
+        * gfal.gfal_get_results()
+    * GetTURLs
+        * lcg-gt()
+        * gridmon.utils.to_retcode()
+    * Get
+        * lcg_util.lcg_cp3()
+    * Del
+        * lcg_util.lcg_del4()
+    * All
+
 # Previous maintainers / contacts
 
 * Christian Bernardt
