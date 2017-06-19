@@ -20,6 +20,6 @@
 
 # Previous maintainers / contacts
 
-Christian Bernardt
-Karsten Schwank
-From src/SRM-probe: Konstantin Skaburskas <konstantin.skaburskas@cern.ch>, CERN, SAM (Service Availability Monitoring)
+* Christian Bernardt
+* Karsten Schwank
+* From src/SRM-probe: Konstantin Skaburskas <konstantin.skaburskas@cern.ch>, CERN, SAM (Service Availability Monitoring)
