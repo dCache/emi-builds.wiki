@@ -1,0 +1,25 @@
+# External dependencies
+
+### Python packages
+
+* distutils
+    * available, but deprecated upstream: https://docs.python.org/3/library/distutils.html#module-distutils
+* python-GridMon
+    * probe.MetricGatherer (as base class)
+    * utils.parse_uri()
+    * gridutils.get_lcg_util_gfal_ver()
+    * gridutils.query_bdii()
+* lcg_util
+    * lcg_util.lcg_cp3()
+    * lcg_util.lcg_del4()
+* gfal
+    * gfal.gfal_init()
+    * gfal.gfal_internal_free()
+    * gfal.gfal_ls()
+    * gfal.gfal_get_results()
+
+# Previous maintainers / contacts
+
+Christian Bernardt
+Karsten Schwank
+From src/SRM-probe: Konstantin Skaburskas <konstantin.skaburskas@cern.ch>, CERN, SAM (Service Availability Monitoring)
