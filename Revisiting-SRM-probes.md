@@ -4,7 +4,7 @@
 
 * distutils
     * available, but deprecated upstream: https://docs.python.org/3/library/distutils.html#module-distutils
-* python-GridMon (source: https://github.com/dCache/emi-builds/wiki/Revisiting-SRM-probes, seems abandoned since 2 years)
+* python-GridMon (source: https://github.com/ARGOeu/python-GridMon, seems abandoned since 2 years)
     * probe.MetricGatherer (as base class)
     * utils.parse_uri()
     * gridutils.get_lcg_util_gfal_ver()
